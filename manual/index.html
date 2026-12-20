@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halo Time 使用说明书 · User guide</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F3EEE6;font-family:-apple-system,"PingFang SC","Noto Sans SC",Roboto,sans-serif;color:#1F2733}
+header{position:sticky;top:0;z-index:5;background:#FFF8EE;border-bottom:1px solid #E6DCCB;padding:10px 12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header h1{font-size:16px;margin:0 auto 0 0;font-weight:700}
+header button,header a{font:inherit;font-size:14px;border:1px solid #D9CBB4;background:#fff;color:#1F2733;border-radius:18px;padding:6px 14px;text-decoration:none;cursor:pointer}
+header button.on{background:#1F2733;color:#fff;border-color:#1F2733}
+#pages{max-width:900px;margin:0 auto;padding:10px 8px 40px}
+.pg{background:#fff;margin:0 auto 10px;box-shadow:0 1px 4px rgba(0,0,0,.12);position:relative}
+.pg canvas{display:block;width:100%;height:auto}
+#msg{text-align:center;padding:40px 16px;color:#6B6257}
+</style>
+</head>
+<body>
+<header>
+  <h1>Halo Time 说明书</h1>
+  <button id="bzh" class="on" onclick="go(1)">中文</button>
+  <button id="ben" onclick="go(28)">English</button>
+  <a href="HaloTime_User_Guide.pdf" download>下载 PDF</a>
+</header>
+<div id="pages"><div id="msg">正在打开说明书… Loading the user guide…</div></div>
+<script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+<script>
+const URL_PDF = "HaloTime_User_Guide.pdf";
+const EN_START = 28;
+pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js";
+const box = document.getElementById("pages");
+let doc = null;
+const done = new Set();
+
+function go(n){
+  const el = document.getElementById("p" + n);
+  if (el) window.scrollTo({top: el.offsetTop - document.querySelector("header").offsetHeight - 6, behavior: "smooth"});
+}
+
+async function draw(n, holder){
+  if (done.has(n)) return;
+  done.add(n);
+  const page = await doc.getPage(n);
+  const w = holder.clientWidth;
+  const v1 = page.getViewport({scale: 1});
+  const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+  const vp = page.getViewport({scale: w / v1.width * dpr});
+  const c = document.createElement("canvas");
+  c.width = vp.width; c.height = vp.height;
+  holder.appendChild(c);
+  await page.render({canvasContext: c.getContext("2d"), viewport: vp}).promise;
+}
+
+pdfjsLib.getDocument(URL_PDF).promise.then(d => {
+  doc = d;
+  box.innerHTML = "";
+  return d.getPage(1);
+}).then(p1 => {
+  const v = p1.getViewport({scale: 1});
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) draw(+e.target.dataset.n, e.target);
+  }), {rootMargin: "1200px 0px"});
+  for (let i = 1; i <= doc.numPages; i++) {
+    const h = document.createElement("div");
+    h.className = "pg"; h.id = "p" + i; h.dataset.n = i;
+    h.style.aspectRatio = v.width + " / " + v.height;
+    box.appendChild(h); io.observe(h);
+  }
+  const zh = document.getElementById("bzh"), en = document.getElementById("ben");
+  window.addEventListener("scroll", () => {
+    const e = document.getElementById("p" + EN_START);
+    const isEn = e && window.scrollY + 200 >= e.offsetTop;
+    zh.classList.toggle("on", !isEn); en.classList.toggle("on", isEn);
+  }, {passive: true});
+  if (location.hash === "#en") setTimeout(() => go(EN_START), 300);
+}).catch(() => {
+  box.innerHTML = '<div id="msg">打不开在线版，请点右上角「下载 PDF」。<br>Could not open the online viewer. Tap "下载 PDF" to download it.</div>';
+});
+</script>
+</body>
+</html>
