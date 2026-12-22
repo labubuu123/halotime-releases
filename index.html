@@ -125,14 +125,19 @@ h1{font-size:clamp(33px,4.7vw,60px)}
 <style>
 section{padding:72px 0}
 section h2{text-align:center}
-.does .g{display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px;margin-top:36px;align-items:start}
+.does .g{display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px;margin-top:36px;align-items:start}
 .cats{display:grid;gap:2px}
 .cats button{text-align:left;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:none;font-weight:500;font-size:17px;white-space:nowrap}
 .cats button:hover{background:var(--field)}
 .cats [aria-selected=true],.cats [aria-selected=true]:hover{background:var(--acc);color:#fff;font-weight:700}
-.show{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:start}
-.dev{background:#17140F;border-radius:20px;padding:12px}
-.dev img{width:100%;aspect-ratio:3/2;border-radius:10px;background:#000}
+.show{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:32px;align-items:start}
+.dev{display:block;position:relative;width:100%;border:0;border-radius:22px;padding:22px 16px 30px;background:var(--field);overflow:hidden;cursor:zoom-in;transition:background-color .7s}
+.dev .bod{display:block;position:relative;transform-origin:51.72% 50.80%;transition:transform .4s cubic-bezier(.3,.9,.4,1)}
+.dev .bod::before{content:"";position:absolute;left:3%;right:3%;bottom:-7%;height:20%;background:radial-gradient(closest-side,var(--glow),transparent);opacity:.8}
+.dev .sh{display:block;position:relative;width:100%;height:auto;filter:drop-shadow(0 8px 14px rgba(90,66,28,.18))}
+.dev #big{position:absolute;left:24.797%;top:26.931%;width:53.852%;height:47.737%;background:#000;clip-path:inset(0 1.7% 0 0 round 0 5px 5px 0)}
+.dev.in{cursor:zoom-out}.dev.in .bod{transform:scale(1.7)}
+.dev .z{position:absolute;right:10px;bottom:10px;background:#fff;color:var(--ink);border-radius:99px;padding:5px 13px;font-size:13.5px;font-weight:700;line-height:1.4}
 .dots{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:10px}
 .dots button{padding:2px;border:2px solid transparent;border-radius:9px;background:none}
 .dots img{border-radius:5px}.dots [aria-pressed=true]{border-color:var(--acc)}
@@ -141,14 +146,14 @@ section h2{text-align:center}
 .info li{padding:10px 0;border-top:1px solid var(--line);line-height:1.45}
 .info li:first-child{border:0}
 @media(max-width:1000px){.does .g{grid-template-columns:172px minmax(0,1fr);gap:24px}.cats button{font-size:15.5px;padding:0 12px;min-height:42px}.show{grid-template-columns:1fr;gap:18px}.info ul{columns:2;column-gap:24px}.info li{break-inside:avoid;border:0;border-bottom:1px solid var(--line);font-size:16px}}
-@media(max-width:620px){section{padding:52px 0}.does .g{grid-template-columns:1fr;gap:16px;margin-top:22px}.cats{display:flex;gap:6px;overflow-x:auto;margin:0 -22px;padding:0 22px;scrollbar-width:none}.cats button{flex:none;background:var(--field);padding:0 16px;border-radius:99px}.info ul{columns:1}}
+@media(max-width:620px){.dev{width:auto;width:calc(100% + 28px);margin:0 -14px;padding:16px 6px 24px}section{padding:52px 0}.does .g{grid-template-columns:1fr;gap:16px;margin-top:22px}.cats{display:flex;gap:6px;overflow-x:auto;margin:0 -22px;padding:0 22px;scrollbar-width:none}.cats button{flex:none;background:var(--field);padding:0 16px;border-radius:99px}.info ul{columns:1}}
 </style>
 <section class="does" id="does">
   <div class="wrap">
     <h2 data-t="does_h"></h2>
     <div class="g"><div class="cats" id="cats" role="tablist"></div>
     <div class="show" id="show" role="tabpanel" aria-live="polite">
-      <div><div class="dev"><img id="big" alt="" width="480" height="320"></div><div class="dots" id="dots"></div></div>
+      <div><button class="dev" id="dev" aria-pressed="false"><span class="bod"><img class="sh" src="img/front.webp" alt="" width="1214" height="913"><img id="big" alt="" width="480" height="320"></span><span class="z" id="dz"></span></button><div class="dots" id="dots"></div></div>
       <div class="info"><h3 id="ct"></h3><ul id="cl"></ul></div>
     </div></div>
     <p class="zt" data-t="z_t"></p>
@@ -329,7 +334,7 @@ if (calm) document.addEventListener("load", e => { const i = e.target; if (i.tag
 const SH = ["cloud","cat","bunny","bear","crown","heart","star","rainbow","house","dome"];
 const COL = [["#FFFFFF","#F7EBD0"],["#F9D65C","#FDF3CC"],["#7FB6EC","#DCECFB"],["#F7AFC0","#FCE6EB"],["#A87650","#F1E3D5"],["#DB4A45","#FBE1DD"],["#6DBB7B","#E0F2E2"]];
 const T = {
-en:{n1:"Functions",n2:"Make yours",n3:"Questions",h1:"A little glow for every part of your day",sub:"Weather, prayer times, lunar and Tamil calendars, music, and a soft glow on your desk. Designed and handmade in Malaysia.",order:"Order on WhatsApp",watch:"Watch the video",chip:"RM269 for the first 20 sets, then RM299. Free shipping in West Malaysia.",try:"See it glow:",mom:["Morning","Rain","Azan","Music","Night"],
+en:{n1:"Functions",zi:"Tap to zoom",zo:"Zoom out",n2:"Make yours",n3:"Questions",h1:"A little glow for every part of your day",sub:"Weather, prayer times, lunar and Tamil calendars, music, and a soft glow on your desk. Designed and handmade in Malaysia.",order:"Order on WhatsApp",watch:"Watch the video",chip:"RM269 for the first 20 sets, then RM299. Free shipping in West Malaysia.",try:"See it glow:",mom:["Morning","Rain","Azan","Music","Night"],
 does_h:"Tap around. It does a lot.",z_t:"12 pets live inside. Tap one!",z:["Cat","Penguin","Puppy","Bunny","Bear","Panda","Fox","Hamster","Frog","Chick","Owl","Koala"],y_h:"Which one is yours?",k_std:"Standard",k_std_p:"Classic flat top, white. First 20 sets.",k_cus:"Custom",k_cus_p:"Your choice of top and colour.",l_top:"Custom tops",l_col:"Colour:",l_msg:"Your WhatsApp message, ready to send",send:"Open WhatsApp",y_n:"Pictures are 3D renders. Colours and shapes are for reference only; the real clock may look slightly different. We confirm everything with you before we start.",
 sh:["Cloud","Cat","Bunny","Bear","Crown","Heart","Star","Rainbow","House","Crescent"],co:["White","Yellow","Blue","Pink","Brown","Red","Green"],
 how:"How ordering works",steps:[["Send the message","Your order is already written. Fill in your name and address."],["Pay in full","We start making your clock after payment."],["We build it by hand","Only 5 clocks a week, so there may be a short queue."],["Shipped within 2 weeks","Free shipping in West Malaysia, with a tracking number."]],
@@ -340,7 +345,7 @@ m:{std:"Hi Halo Time! I'd like to order a clock 😊\n\nModel: Standard, flat to
 cus:"Hi Halo Time! I'd like a custom clock 😊\n\nTop: {s}\nColour: {c}\nPrice on website: RM459\nQuantity: 1\nName: \nState / postcode: \n\nCan you make this one, and how long will it take?",
 col:"Hi Halo Time! I make content and I'm interested in your clock.\n\nMy name: \nMy page / channel link: \nPlatform and followers: \nMy idea: \n\nDo you have a review unit or a collab plan? Thank you!",
 ask:"Hi Halo Time! I saw your website and have a question before I order:\n\n"}},
-ms:{n1:"Fungsi",n2:"Pilih gaya",n3:"Soalan",h1:"Cahaya kecil yang menemani hari anda",sub:"Cuaca, waktu solat, kalendar Cina dan Tamil, muzik, serta cahaya lembut di meja anda. Direka dan dibuat dengan tangan di Malaysia.",order:"Tempah di WhatsApp",watch:"Tonton video",chip:"RM269 untuk 20 set pertama, kemudian RM299. Penghantaran percuma di Semenanjung Malaysia.",try:"Lihat cahayanya:",mom:["Pagi","Hujan","Azan","Muzik","Malam"],
+ms:{n1:"Fungsi",zi:"Tekan untuk besarkan",zo:"Kecilkan",n2:"Pilih gaya",n3:"Soalan",h1:"Cahaya kecil yang menemani hari anda",sub:"Cuaca, waktu solat, kalendar Cina dan Tamil, muzik, serta cahaya lembut di meja anda. Direka dan dibuat dengan tangan di Malaysia.",order:"Tempah di WhatsApp",watch:"Tonton video",chip:"RM269 untuk 20 set pertama, kemudian RM299. Penghantaran percuma di Semenanjung Malaysia.",try:"Lihat cahayanya:",mom:["Pagi","Hujan","Azan","Muzik","Malam"],
 does_h:"Cuba tekan. Banyak yang ia boleh buat.",z_t:"12 haiwan tinggal di dalamnya. Cuba tekan!",z:["Kucing","Penguin","Anak anjing","Arnab","Beruang","Panda","Musang","Hamster","Katak","Anak ayam","Burung hantu","Koala"],y_h:"Yang mana pilihan anda?",k_std:"Standard",k_std_p:"Atas rata klasik, putih. 20 set pertama.",k_cus:"Tempahan khas",k_cus_p:"Pilih bentuk atas dan warna sendiri.",l_top:"Bentuk atas tempahan khas",l_col:"Warna:",l_msg:"Mesej WhatsApp anda, sedia untuk dihantar",send:"Buka WhatsApp",y_n:"Gambar ialah lukisan 3D. Warna dan bentuk sebagai rujukan sahaja; jam sebenar mungkin sedikit berbeza. Kami sahkan semuanya dengan anda sebelum mula.",
 sh:["Awan","Kucing","Arnab","Beruang","Mahkota","Hati","Bintang","Pelangi","Rumah","Bulan sabit"],co:["Putih","Kuning","Biru","Merah jambu","Coklat","Merah","Hijau"],
 how:"Cara menempah",steps:[["Hantar mesej","Tempahan sudah siap ditulis. Isi nama dan alamat anda."],["Bayar penuh","Kami mula membuat jam selepas bayaran diterima."],["Kami buat dengan tangan","Hanya 5 jam seminggu, jadi mungkin ada giliran."],["Dihantar dalam 2 minggu","Percuma di Semenanjung Malaysia, dengan nombor penjejakan."]],
@@ -351,7 +356,7 @@ m:{std:"Hai Halo Time! Saya mahu tempah sebuah jam 😊\n\nModel: Standard, atas
 cus:"Hai Halo Time! Saya mahu jam tempahan khas 😊\n\nBentuk atas: {s}\nWarna: {c}\nHarga di laman web: RM459\nKuantiti: 1\nNama: \nNegeri / poskod: \n\nBoleh buat yang ini? Berapa lama siapnya?",
 col:"Hai Halo Time! Saya pencipta kandungan dan berminat dengan jam anda.\n\nNama saya: \nPautan halaman / saluran: \nPlatform dan pengikut: \nIdea saya: \n\nAda unit untuk ulasan atau pelan kerjasama? Terima kasih!",
 ask:"Hai Halo Time! Saya sudah lihat laman web anda dan ada soalan sebelum menempah:\n\n"}},
-zh:{n1:"功能",n2:"选一台",n3:"问答",h1:"一盏小光，陪你过每一天",sub:"天气、祈祷时间、农历和淡米尔历、音乐，还有桌面上柔柔的光。马来西亚设计，手工制作。",order:"WhatsApp 下单",watch:"看视频",chip:"首 20 套 RM269，之后 RM299，西马包邮。",try:"看它发光：",mom:["早上","下雨","Azan","音乐","晚上"],
+zh:{n1:"功能",zi:"点一下放大",zo:"缩小",n2:"选一台",n3:"问答",h1:"一盏小光，陪你过每一天",sub:"天气、祈祷时间、农历和淡米尔历、音乐，还有桌面上柔柔的光。马来西亚设计，手工制作。",order:"WhatsApp 下单",watch:"看视频",chip:"首 20 套 RM269，之后 RM299，西马包邮。",try:"看它发光：",mom:["早上","下雨","Azan","音乐","晚上"],
 does_h:"点点看，它会的还真不少",z_t:"钟里住着 12 只小动物，点一只试试！",z:["小猫","小企鹅","小狗","小兔","小熊","熊猫","小狐狸","仓鼠","青蛙","小鸡","猫头鹰","考拉"],y_h:"哪一台是你的？",k_std:"标准款",k_std_p:"经典平顶，白色。首 20 套。",k_cus:"定制款",k_cus_p:"造型和颜色由你选。",l_top:"定制造型",l_col:"颜色：",l_msg:"要发的 WhatsApp，已经帮你写好",send:"打开 WhatsApp",y_n:"图片是 3D 效果图，颜色和造型仅供参考，实物可能略有不同。开始制作前会跟你确认。",
 sh:["云朵","猫咪","兔子","小熊","皇冠","爱心","星星","彩虹","小房子","新月"],co:["白色","黄色","蓝色","粉色","棕色","红色","绿色"],
 how:"怎么下单",steps:[["发出消息","内容已经写好，填上名字和地址就行。"],["付清全款","收到款项后才开始制作。"],["手工制作","一个礼拜只做 5 台，可能要排一下队。"],["两个礼拜内寄出","西马包邮，会给你追踪号。"]],
@@ -383,6 +388,8 @@ $(".fx.r").innerHTML = Array.from({length: 26}, (_, i) => `<b style="left:${(i *
 $(".fx.s").innerHTML = Array.from({length: 30}, (_, i) => `<b style="left:${(i * 41 + 7) % 100}%;top:${(i * 23) % 70}%;animation-delay:-${(i * .7) % 3}s"></b>`).join("");
 
 /* functions */
+const zoomText = () => $("#dz").textContent = T[lang][$("#dev").classList.contains("in") ? "zo" : "zi"];
+$("#dev").addEventListener("click", () => { $("#dev").setAttribute("aria-pressed", $("#dev").classList.toggle("in")); zoomText(); });
 function drawPic(){ const p = PICS[cat][pic]; $("#big").src = `img/${p}.png`; $("#big").alt = FULL[lang][cat][0]; press($$("#dots button"), pic); }
 function drawCat(){
   const [h, li] = FULL[lang][cat];
@@ -433,7 +440,7 @@ function apply(l){
   $("#steps").innerHTML = d.steps.map(s => `<li><div><b>${s[0]}</b><span>${s[1]}</span></div></li>`).join("");
   $("#spec").innerHTML = d.sp.map(s => `<div><dt>${s[0]}</dt><dd>${s[1]}</dd></div>`).join("");
   $("#qs").innerHTML = d.qa.map(q => `<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
-  drawCat(); drawPick();
+  drawCat(); drawPick(); zoomText();
   try { localStorage.setItem("ht_lang", l); } catch (e) {}
 }
 $$(".langs button").forEach(b => b.addEventListener("click", () => apply(b.dataset.lang)));
