@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halo Time — smart desk clock made in Malaysia</title>
+<meta name="claude:search" content="Product page for Halo Time, a smart desk clock. The whole page changes colour with the clock's glow: morning, rain, azan, music and night. Visitors tap through every function, pick a top shape and body colour in a live preview, and order on WhatsApp with a ready-written message. In English, Malay and Chinese, with specs, FAQ, video and a press kit.">
+<meta name="description" content="Halo Time: a smart desk clock for Malaysian homes. Weather, prayer times, lunar and Tamil calendars, music and a soft glow. Handmade in Malaysia.">
+<meta name="copyright" content="© 2026 Halo Time">
+<meta property="og:title" content="Halo Time — smart desk clock made in Malaysia">
+<meta property="og:description" content="A little glow for every part of your day. Handmade in Malaysia. RM299, early bird RM269.">
+<meta property="og:image" content="https://labubuu123.github.io/halotime-releases/img/og.jpg">
+<meta property="og:url" content="https://labubuu123.github.io/halotime-releases/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--field:#FBEFD0;--desk:#F2DEB0;--on:#2B2620;--glow:#FFB84D;--acc:#A65A0B;--ink:#2B2620;--mute:#6A6156;--line:#EBE3D4;
+ --head:"Unbounded","Noto Sans SC",sans-serif;--body:"Figtree","Noto Sans SC",system-ui,-apple-system,"PingFang SC",sans-serif}
+[data-m=rain]{--field:#DCE9F7;--desk:#C3D7EE;--glow:#7FB2F5;--acc:#2C5F9E}
+[data-m=azan]{--field:#DDF0E4;--desk:#C2E2D0;--glow:#5FD3A6;--acc:#1B6E52}
+[data-m=music]{--field:#FBE4E2;--desk:#F3CDCB;--glow:#FF92A6;--acc:#A83A52}
+[data-m=night]{--field:#37345A;--desk:#2A2848;--on:#FFF8E8;--glow:#FFC98A;--acc:#4B4682}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#FFFCF6;color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+h1,h2{font-family:var(--head);font-weight:800;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(26px,3.5vw,42px)}
+:lang(zh) h1,:lang(zh) h2{font-weight:900;letter-spacing:0;line-height:1.2}
+img{max-width:100%;height:auto;display:block}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;border:0;font-weight:700;text-decoration:none;color:inherit}
+.wa{background:#137A46;color:#fff}.wa svg{width:22px;height:22px;flex:none}
+.ghost{background:none;border:2px solid currentColor}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+:lang(zh) h1,:lang(zh) h2{word-break:keep-all}
+h1,h2,.sub,.price,.chip,.crew p,.steps span{text-wrap:balance}
+@media(max-width:620px){.moments{gap:4px}.moments button{padding:0 9px 0 8px;font-size:14px;gap:5px}}
+.kind s{white-space:nowrap}
+@media(max-width:1000px){.kind button s{flex:0 0 100%;margin:0!important}}
+@media(max-width:620px){.moments button i{display:none}.moments button{padding:0 11px}}
+</style>
+</head>
+<body data-m="morning">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.3Z"/></symbol></svg>
+
+<style>
+.hero{position:relative;background:var(--field);color:var(--on);transition:background-color .7s,color .4s;overflow:hidden}
+.top{position:relative;z-index:5;display:flex;align-items:center;gap:22px;height:76px}
+.logo{font:800 20px var(--head);text-decoration:none;color:inherit;margin-right:auto;white-space:nowrap}
+.top a.n{text-decoration:none;color:inherit;font-weight:500}
+.top a.n:hover{text-decoration:underline;text-underline-offset:5px}
+.langs{display:flex;gap:2px}
+.langs button{background:none;border:0;border-radius:99px;min-height:40px;padding:0 13px;font-weight:700;font-size:15px}
+.langs [aria-pressed=true]{background:var(--on);color:var(--field)}
+.stage{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);align-items:center;gap:12px;padding:10px 0 30px}
+.copy{position:relative;z-index:3}
+h1{font-size:clamp(33px,4.7vw,60px)}
+.sub{margin:20px 0 26px;font-size:clamp(17px,1.5vw,20px);max-width:34ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.chip{margin:34px auto 0;width:fit-content;max-width:100%;background:var(--field);color:var(--on);border-radius:18px;padding:14px 24px;text-align:center;font-weight:500;transition:background-color .7s}
+.clock{position:relative}
+.clock::before{content:"";position:absolute;left:2%;right:0;bottom:-3%;height:34%;background:radial-gradient(closest-side,var(--glow),transparent);opacity:.95;transition:opacity .5s}
+[data-m=azan] .clock::before{animation:breathe 4s ease-in-out infinite}
+[data-m=music] .clock::before{animation:beat .75s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.4}}
+@keyframes beat{0%{transform:scale(1.05)}60%{transform:scale(.93);opacity:.6}}
+.clock .shots{position:relative;aspect-ratio:1100/1000}
+.clock .shots img:not(.live){filter:drop-shadow(0 10px 22px rgba(90,66,28,.22))}
+.clock .shots img{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .6s}
+.clock .shots img.on{opacity:1}
+.clock .shots .live{inset:37% auto auto 30.636%;width:48.455%;height:38.6%}
+.pet{position:absolute;z-index:3;transform-origin:50% 100%;animation:pop .55s cubic-bezier(.3,1.6,.5,1)}
+.pet.a{right:17%;bottom:78.6%;height:24%;width:auto;max-width:none}
+
+@keyframes pop{from{transform:scale(.4) translateY(30%)}}
+.moments{position:relative;z-index:4;display:flex;gap:8px;justify-content:center;padding:0 0 30px}
+.moments span{align-self:center;margin-right:6px;font-weight:500;flex:none}
+.moments button{flex:none;min-height:46px;padding:0 20px 0 14px;border-radius:99px;border:2px solid transparent;background:color-mix(in srgb,var(--on) 12%,transparent);font-weight:700;display:flex;align-items:center;gap:9px}
+.moments button i{width:16px;height:16px;border-radius:50%;background:var(--c)}
+.moments [aria-pressed=true]{background:var(--on);color:var(--field)}
+.fx{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .6s}
+.fx b{position:absolute;display:block}
+[data-m=rain] .fx.r,[data-m=night] .fx.s{opacity:1}
+.fx.r b{width:3px;height:26px;border-radius:3px;background:#6E9FDB;opacity:.55;top:-30px;animation:fall 1.1s linear infinite}
+@keyframes fall{to{transform:translateY(720px)}}
+.fx.s b{width:4px;height:4px;border-radius:50%;background:#FFE9B8;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.2}}
+@media(max-width:900px){.top a.n{display:none}.stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sub{font-size:16px;margin:14px 0 20px}.btn{min-height:48px;padding:0 20px}.moments>span{display:none}}
+@media(max-width:620px){.top{gap:8px}.stage{grid-template-columns:1fr;padding:4px 0 18px}.copy{text-align:center}.sub{margin-inline:auto}.cta{justify-content:center}.clock{width:min(88%,360px);margin:14px auto 0}.moments{gap:6px;padding-bottom:22px}.moments button{padding:0 11px 0 9px;min-height:44px;gap:6px;font-size:14.5px}.moments button i{width:12px;height:12px}}
+</style>
+<header class="hero" id="top">
+  <div class="fx r" aria-hidden="true"></div><div class="fx s" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="top">
+      <a class="logo" href="#top">Halo Time</a>
+      <a class="n" href="#does" data-t="n1"></a><a class="n" href="#yours" data-t="n2"></a><a class="n" href="#faq" data-t="n3"></a>
+      <div class="langs" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="ms">BM</button><button data-lang="zh">中文</button></div>
+    </div>
+    <div class="stage">
+      <div class="copy">
+        <h1 data-t="h1"></h1>
+        <p class="sub" data-t="sub"></p>
+        <div class="cta">
+          <a class="btn wa" data-wa="std" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-t="order"></span></a>
+          <button class="btn ghost" id="play" data-t="watch"></button>
+        </div>
+      </div>
+      <div class="clock">
+        <div class="shots" id="shots"></div>
+        <img class="pet a" alt="">
+      </div>
+    </div>
+    <div class="moments" id="moments" role="group"><span data-t="try"></span></div>
+  </div>
+</header>
+
+<main>
+<style>
+section{padding:72px 0}
+section h2{text-align:center}
+.does .g{display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px;margin-top:36px;align-items:start}
+.cats{display:grid;gap:2px}
+.cats button{text-align:left;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:none;font-weight:500;font-size:17px;white-space:nowrap}
+.cats button:hover{background:var(--field)}
+.cats [aria-selected=true],.cats [aria-selected=true]:hover{background:var(--acc);color:#fff;font-weight:700}
+.show{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:start}
+.dev{background:#17140F;border-radius:20px;padding:12px}
+.dev img{width:100%;aspect-ratio:3/2;border-radius:10px;background:#000}
+.dots{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:10px}
+.dots button{padding:2px;border:2px solid transparent;border-radius:9px;background:none}
+.dots img{border-radius:5px}.dots [aria-pressed=true]{border-color:var(--acc)}
+.info h3{font:800 23px/1.25 var(--head);margin-bottom:8px}:lang(zh) .info h3{font-weight:900}
+.info ul{list-style:none;padding:0}
+.info li{padding:10px 0;border-top:1px solid var(--line);line-height:1.45}
+.info li:first-child{border:0}
+@media(max-width:1000px){.does .g{grid-template-columns:172px minmax(0,1fr);gap:24px}.cats button{font-size:15.5px;padding:0 12px;min-height:42px}.show{grid-template-columns:1fr;gap:18px}.info ul{columns:2;column-gap:24px}.info li{break-inside:avoid;border:0;border-bottom:1px solid var(--line);font-size:16px}}
+@media(max-width:620px){section{padding:52px 0}.does .g{grid-template-columns:1fr;gap:16px;margin-top:22px}.cats{display:flex;gap:6px;overflow-x:auto;margin:0 -22px;padding:0 22px;scrollbar-width:none}.cats button{flex:none;background:var(--field);padding:0 16px;border-radius:99px}.info ul{columns:1}}
+</style>
+<section class="does" id="does">
+  <div class="wrap">
+    <h2 data-t="does_h"></h2>
+    <div class="g"><div class="cats" id="cats" role="tablist"></div>
+    <div class="show" id="show" role="tabpanel" aria-live="polite">
+      <div><div class="dev"><img id="big" alt="" width="480" height="320"></div><div class="dots" id="dots"></div></div>
+      <div class="info"><h3 id="ct"></h3><ul id="cl"></ul></div>
+    </div></div>
+    <p class="zt" data-t="z_t"></p>
+    <div class="zoo" id="zoo"></div>
+  </div>
+</section>
+
+<style>
+.does{padding-bottom:0}
+.zt{text-align:center;font-weight:700;font-size:19px;margin:56px 0 14px}
+.zoo{display:flex;align-items:flex-end;justify-content:space-between}
+.zoo button{flex:1 1 0;background:none;border:0;padding:0;line-height:0;border-radius:14px}
+.zoo img{width:auto;height:min(9.4vw,120px);max-width:none;margin:0 auto;transition:transform .2s}
+.zoo button:hover img{transform:translateY(-6px)}
+@media(max-width:620px){.does{padding-bottom:52px}.zt{margin:40px 0 10px}.zoo{display:grid;grid-template-columns:repeat(6,1fr);gap:16px 0;margin:0 -8px}.zoo button{display:flex;justify-content:center;border-radius:0;border-bottom:7px solid var(--desk);transition:border-color .7s}.zoo button:nth-child(6n+1){border-radius:0 0 0 7px}.zoo button:nth-child(6n){border-radius:0 0 7px 0}.zoo img{height:17.5vw;max-height:104px;margin:0 -20px}}
+.yours{background:var(--tint,#F7EBD0);transition:background-color .5s}
+.cfg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:8px 48px;align-items:start}.cfg h2{grid-column:1/-1;margin-bottom:18px}
+.pv{position:sticky;top:0;align-self:start;aspect-ratio:860/780;max-width:560px;width:100%;margin:0 auto}
+.pv img,.pv i{position:absolute;inset:0;width:100%;height:100%}
+.pv i{mix-blend-mode:multiply;transition:background-color .4s;-webkit-mask-size:100% 100%;mask-size:100% 100%}
+.pv{isolation:isolate}
+.pvs{position:absolute;inset:0;isolation:isolate;transform-origin:49% 65%;transition:transform .45s cubic-bezier(.3,1.3,.5,1)}
+.pv.std .pvs{transform:translateY(-14%) scale(1.2)}
+.pvs::before{content:"";position:absolute;left:8%;right:6%;bottom:4.5%;height:13%;background:radial-gradient(closest-side,rgba(60,44,20,.34),transparent)}
+.lab{font-weight:700;margin:22px 0 10px}
+.tops{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.tops button{background:#DCCFB8;overflow:hidden;border:2px solid transparent;border-radius:14px;padding:0 2px 8px;font-size:14px;font-weight:500;line-height:1.2}
+.tops img{width:100%;aspect-ratio:860/780;margin:4px auto 4px}
+.tops [aria-pressed=true],.kind [aria-pressed=true]{border-color:var(--ink)}
+.sw{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;max-width:410px}
+.sw button{width:100%;aspect-ratio:1;border-radius:50%;border:3px solid #fff;padding:0;box-shadow:0 0 0 1px rgba(60,44,20,.16)}
+.sw [aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+.kind{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kind button{text-align:left;background:#fff;border:2px solid transparent;border-radius:16px;padding:14px 18px}
+.kind button{display:flex;flex-direction:column;justify-content:flex-start}.kind b{display:flex;flex-wrap:wrap;align-items:baseline;font:800 26px var(--head)}.kind s{font:500 16px var(--body);color:var(--mute);margin-left:8px}
+.kind span{font-weight:700}.kind small{display:block;color:var(--mute);font-size:15px;line-height:1.35;margin-top:3px}
+.bub{background:#DDF6CF;color:#12301F;border-radius:16px 16px 4px 16px;padding:14px 16px;margin:8px 0 14px;font-size:15.5px;line-height:1.5;white-space:pre-line}
+.fine{font-size:14.5px;color:var(--mute);margin-top:14px}
+.go{display:flex}#go{width:100%}
+@media(max-width:1000px){.cfg{gap:8px 26px;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}.kind button{padding:12px 14px}.kind b{font-size:21px}.tops button{font-size:13px}}
+@media(max-width:620px){.cfg{grid-template-columns:1fr}.cfg h2{margin-bottom:10px}.pv{position:relative;max-width:310px;margin:0 auto 14px}.sw{grid-template-columns:repeat(7,44px);justify-content:space-between;gap:0;max-width:none}}
+</style>
+<section class="yours" id="yours">
+  <div class="wrap cfg">
+    <h2 data-t="y_h"></h2>
+    <div class="pv"><div class="pvs"><img id="pvi" alt="" width="860" height="780"><i id="pvm"></i></div></div>
+    <div>
+      <div class="kind" id="kind">
+        <button data-k="std"><span data-t="k_std"></span><b>RM269<s>RM299</s></b><small data-t="k_std_p"></small></button>
+        <button data-k="cus"><span data-t="k_cus"></span><b>RM459</b><small data-t="k_cus_p"></small></button>
+      </div>
+      <p class="lab" data-t="l_top"></p><div class="tops" id="tops"></div>
+      <p class="lab"><span data-t="l_col"></span> <span id="cn" style="font-weight:400"></span></p><div class="sw" id="sw"></div>
+      <p class="lab" data-t="l_msg"></p>
+      <div class="bub" id="bub"></div>
+      <a class="btn wa solid" id="go" data-wa="pick" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-t="send"></span></a>
+      <p class="fine" data-t="y_n"></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.facts h2+*{margin-top:34px}
+.steps{list-style:none;padding:0;counter-reset:a;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.steps li{counter-increment:a;text-align:center;position:relative}
+.steps li::before{content:counter(a);display:grid;place-items:center;width:46px;height:46px;margin:0 auto 12px;border-radius:50%;background:var(--field);color:var(--on);font:800 17px var(--head);position:relative;z-index:1}
+.steps li:not(:last-child)::after{content:"";position:absolute;top:22px;left:calc(50% + 23px);width:calc(100% - 22px);height:2px;background:var(--line)}
+.steps b{display:block;font-size:18px;line-height:1.3;margin-bottom:4px}.steps span{color:var(--mute);font-size:16px;line-height:1.45;display:block}
+.spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin:0}
+.spec div{border-top:1px solid var(--line);padding:14px 0 16px}
+.spec dt{color:var(--mute);font-size:15px}.spec dd{margin:0;font-weight:500;line-height:1.4}
+.facts h2.b{margin-top:64px}
+@media(max-width:620px){.steps{grid-template-columns:1fr;gap:18px}.steps li{display:grid;grid-template-columns:46px 1fr;gap:14px;text-align:left}.steps li::before{margin:0}.steps li:not(:last-child)::after{left:22px;top:46px;width:2px;height:calc(100% - 28px)}.spec{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.spec div{padding:11px 0}}
+</style>
+<section class="facts">
+  <div class="wrap"><h2 data-t="how"></h2><ol class="steps" id="steps"></ol>
+    <p class="chip" data-t="chip"></p>
+    <h2 class="b" data-t="spec"></h2><dl class="spec" id="spec"></dl></div>
+</section>
+
+<style>
+.crew{background:var(--field);color:var(--on);transition:background-color .7s;padding:56px 0 0;overflow:hidden}
+.crew .wrap{text-align:center}.crew p{margin:14px auto 24px;max-width:52ch;font-size:18px}.crew .cta{justify-content:center}
+.crew .cn{display:block;max-width:44ch;margin:16px auto 0;font-size:14.5px;line-height:1.5;text-wrap:balance;opacity:.8}
+.pets{display:flex;align-items:flex-end;justify-content:center;gap:34px;margin-top:34px}
+.pets img{height:112px;width:auto}
+@media(max-width:620px){.pets{gap:14px;margin-top:26px}.pets img{height:80px}}
+.faq .q{columns:2;column-gap:56px;margin-top:26px}
+.faq details{break-inside:avoid;border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:700;padding:15px 34px 15px 0;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:10px;font:600 22px var(--head);color:var(--acc)}
+.faq [open] summary::after{content:"–"}
+.faq details p{color:var(--mute);padding-bottom:16px}
+.faq .ask{text-align:center;margin-top:30px}
+@media(max-width:620px){.faq .q{columns:1}}
+footer{background:var(--field);color:var(--on);transition:background-color .7s;text-align:center;padding:0 0 34px;margin-top:76px}
+footer img{display:block;height:92px;width:auto;margin:0 auto -58px;transform:translateY(-89px)}
+footer strong{display:block;position:relative;font:800 24px/1.2 var(--head)}
+footer p{margin:6px 0 20px}
+footer a{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border:2px solid currentColor;border-radius:99px;color:inherit;font-weight:700;text-decoration:none}
+footer a:hover{background:var(--on);color:var(--field)}
+footer small{display:block;margin:26px auto 0;max-width:46ch;font-size:14.5px;line-height:1.55;text-wrap:balance;opacity:.82}
+dialog{border:0;padding:0;border-radius:18px;background:#000;width:min(960px,94vw);overflow:hidden}
+dialog::backdrop{background:rgba(20,18,36,.78)}
+dialog video{width:100%;display:block;aspect-ratio:16/9}
+dialog .bar{display:flex;gap:16px;align-items:center;color:#fff;padding:10px 10px 10px 20px;font-size:15px}
+dialog .bar p{flex:1}dialog button{min-height:44px;padding:0 18px;border-radius:99px;border:0;background:#fff;color:#111;font-weight:700}
+</style>
+<section class="crew">
+  <div class="wrap">
+    <div class="t"><h2 data-t="c_h"></h2><p data-t="c_p"></p>
+      <div class="cta"><a class="btn wa" data-wa="col" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-t="c_b"></span></a><a class="btn ghost" href="kit/HaloTime_press_kit.zip" download data-t="c_k"></a></div><small class="cn" data-t="c_n"></small></div>
+    <div class="pets" id="pets" aria-hidden="true"></div>
+  </div>
+</section>
+<section class="faq" id="faq"><div class="wrap"><h2 data-t="f_h"></h2><div class="q" id="qs"></div>
+  <p class="ask"><a class="btn wa solid" data-wa="ask" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-t="ask"></span></a></p></div></section>
+</main>
+<footer><div class="wrap"><img src="img/pet/sleep.webp" alt="" loading="lazy"><strong>Halo Time</strong><p data-t="foot"></p><a href="https://labubuu123.github.io/halotime-releases/manual/" target="_blank" rel="noopener" data-t="guide"></a><small data-t="copy"></small></div></footer>
+<dialog id="vid"><video controls playsinline preload="none" poster="img/video_poster.jpg" src="img/halotime.mp4"></video><div class="bar"><p data-t="v_n"></p><button id="vx" data-t="close"></button></div></dialog>
+
+<script>
+{
+/* ===== Put your WhatsApp number here: country code first, no + and no spaces ===== */
+const WHATSAPP = "60XXXXXXXXX";
+const FULL = {
+en:[
+["Weather and air",["7-day forecast, with morning, afternoon and night rain","MetMalaysia weather warnings for your state","River level alerts near you","Reminder to take an umbrella before you go out","Air quality, moon phase, sunrise and sunset","Room temperature and humidity, with a damp warning"]],
+["Islamic",["JAKIM prayer times for your zone","Full azan, choose which prayers and how loud","Iqamah countdown","Qibla direction and Hijri date","Ramadan mode with Imsak and iftar countdown","A backup azan stored in the clock"]],
+["Chinese",["Lunar date and zodiac year","Daily almanac 宜 / 忌 and lucky hours","24 solar terms","Reminders on the 1st, the 15th and festivals"]],
+["Hindu / Tamil",["Tamil date","Rahu Kalam and Yamagandam each day","Amavasai, Pournami and Pradosham","Hindu festival countdown and reminders"]],
+["Waking up",["5 alarms with names and chosen days","Sunrise light, 10 minutes before","Volume rises slowly, 9-minute snooze","Wake to music from your phone","Kids' wake-up light: orange for sleep, green for get up"]],
+["Notes and dates",["Up to 12 notes, with timed reminders","On-screen keyboard: English, Malay, pinyin, emoji","Monthly calendar with public holidays by state","Countdowns for birthdays and anniversaries"]],
+["From your phone",["Scan to send messages, notes and photos","No app, no account","Your own photo as the background"]],
+["Music and sound",["Stereo Bluetooth speaker","Malaysian internet radio, plus your own stations","Send the radio to Bluetooth headphones","Sleep sounds: rain, waves, fan, white noise, with a timer","Two clocks play together, or as left and right","Bass boost, balance and night sound"]],
+["Desk glow",["Follows the weather, one colour, rainbow, or 12 separate colours","Light show that follows the music","Gentle light for prayers, rain and messages"]],
+["Looks",["19 moving themes, light, dark or automatic","5 full-screen clock styles","12 weather pets that dress for the weather and earn outfits","Festive themes for Raya, Chinese New Year, Deepavali, Christmas and Merdeka","Night mode and automatic brightness"]],
+["Timer",["Quick +1, +5 and +10 minutes","25 + 5 minutes: focus, then rest"]],
+["Prices",["Weekly RON95, RON97, diesel and BUDI95 prices","Kijang Emas gold price","3 exchange rates of your choice"]],
+["Always working",["Works offline: time, alarms, prayer times, calendar and notes","Keeps time through a power cut","One smart touch key on top","Free updates at night, and only signed software installs"]]
+],
+ms:[
+["Cuaca dan udara",["Ramalan 7 hari, dengan hujan pagi, petang dan malam","Amaran cuaca MetMalaysia untuk negeri anda","Amaran paras sungai berdekatan","Peringatan membawa payung sebelum keluar","Kualiti udara, fasa bulan, matahari terbit dan terbenam","Suhu dan kelembapan bilik, dengan amaran lembap"]],
+["Islam",["Waktu solat JAKIM untuk zon anda","Azan penuh, pilih waktu solat dan kekuatan bunyi","Kiraan detik iqamah","Arah kiblat dan tarikh Hijrah","Mod Ramadan dengan kiraan Imsak dan berbuka","Azan simpanan dalam jam"]],
+["Cina",["Tarikh lunar dan tahun zodiak","Almanak harian 宜 / 忌 dan waktu baik","24 musim suria","Peringatan hari ke-1, ke-15 dan perayaan"]],
+["Hindu / Tamil",["Tarikh Tamil","Rahu Kalam dan Yamagandam setiap hari","Amavasai, Pournami dan Pradosham","Kiraan detik dan peringatan perayaan Hindu"]],
+["Bangun tidur",["5 penggera dengan nama dan hari pilihan","Cahaya matahari terbit, 10 minit lebih awal","Bunyi semakin kuat, tunda 9 minit","Bangun dengan muzik dari telefon","Lampu bangun kanak-kanak: jingga untuk tidur, hijau untuk bangun"]],
+["Nota dan tarikh",["Sehingga 12 nota, dengan peringatan bermasa","Papan kekunci skrin: Inggeris, Melayu, pinyin, emoji","Kalendar bulanan dengan cuti umum mengikut negeri","Kiraan detik hari jadi dan ulang tahun"]],
+["Dari telefon",["Imbas untuk menghantar mesej, nota dan gambar","Tanpa aplikasi, tanpa akaun","Gambar anda sendiri sebagai latar"]],
+["Muzik dan bunyi",["Pembesar suara Bluetooth stereo","Radio internet Malaysia, dan stesen anda sendiri","Hantar radio ke fon kepala Bluetooth","Bunyi tidur: hujan, ombak, kipas, bunyi putih, dengan pemasa","Dua jam main bersama, atau sebagai kiri dan kanan","Bes tambahan, imbangan dan bunyi malam"]],
+["Cahaya meja",["Ikut cuaca, satu warna, pelangi, atau 12 warna berasingan","Persembahan cahaya ikut muzik","Cahaya lembut untuk solat, hujan dan mesej"]],
+["Rupa",["19 tema bergerak, cerah, gelap atau automatik","5 gaya jam skrin penuh","12 haiwan cuaca yang berpakaian ikut cuaca dan mengumpul pakaian","Tema perayaan Raya, Tahun Baru Cina, Deepavali, Krismas dan Merdeka","Mod malam dan kecerahan automatik"]],
+["Pemasa",["Tambah pantas +1, +5 dan +10 minit","25 + 5 minit: fokus, kemudian rehat"]],
+["Harga",["Harga mingguan RON95, RON97, diesel dan BUDI95","Harga emas Kijang Emas","3 kadar tukaran pilihan anda"]],
+["Sentiasa berfungsi",["Boleh tanpa internet: masa, penggera, waktu solat, kalendar dan nota","Masa tetap berjalan semasa bekalan elektrik terputus","Satu kekunci sentuh pintar di atas","Kemas kini percuma pada waktu malam, dan hanya perisian yang ditandatangani dipasang"]]
+],
+zh:[
+["天气和空气",["7 天预报，分早上、下午、晚上有没有雨","你那一州的 MetMalaysia 天气警报","附近河水水位警报","出门前提醒你带伞","空气质量、月相、日出日落","室内温度和湿度，太潮湿会提醒"]],
+["伊斯兰",["你那一区的 JAKIM 祈祷时间","完整 azan，可以选哪几个祈祷和音量","iqamah 倒数","朝拜方向（qibla）和回历","斋戒月模式，倒数 Imsak 和开斋","钟里存了一份后备 azan"]],
+["华人",["农历日期和生肖年","每天的黄历宜忌和吉时","二十四节气","初一、十五和节日提醒"]],
+["兴都 / 淡米尔",["淡米尔历日期","每天的 Rahu Kalam 和 Yamagandam","Amavasai、Pournami 和 Pradosham","兴都节日倒数和提醒"]],
+["叫醒",["5 组闹钟，可以取名字、选星期","日出灯，响前 10 分钟慢慢变亮","铃声由小到大，贪睡 9 分钟","用手机的歌叫醒你","儿童起床灯：橙色继续睡，绿色可以起床"]],
+["便签和日子",["最多 12 条便签，可以定时提醒","屏幕键盘：英文、马来文、拼音、emoji","月历，有各州公共假期","生日、纪念日倒数"]],
+["用手机传",["扫码就能传留言、便签和照片","不用 App，不用注册","用自己的照片当背景"]],
+["音乐和声音",["立体声蓝牙喇叭","马来西亚网络电台，也能加自己的电台","把电台送到蓝牙耳机","助眠声音：雨声、海浪、风扇、白噪音，可以定时关","两台钟一起播放，或分左右声道","低音增强、左右平衡和夜间音效"]],
+["桌面灯光",["跟着天气、单色、彩虹，或 12 颗灯各一种颜色","跟着音乐的灯光秀","祈祷、下雨、留言时有柔和的灯光提示"]],
+["外观",["19 个会动的主题，深色、浅色或自动","5 种全屏时钟","12 种天气小动物，跟着天气打扮，还能收集衣服","节日主题：开斋节、农历新年、屠妖节、圣诞节、国庆","夜间模式和自动亮度"]],
+["计时",["快速加 1、5、10 分钟","25 + 5 分钟：专注，再休息"]],
+["价格",["每周 RON95、RON97、柴油和 BUDI95 油价","Kijang Emas 金价","自选 3 种汇率"]],
+["一直都能用",["没网也能用：时间、闹钟、祈祷时间、日历、便签","停电也继续走时","顶部一个智能触摸键","夜里免费自动更新，只安装有签名的软件"]]
+]};
+const PICS = [["s_warn","s_flood","n_sky"],["s_prayer","s_azan","n_ram"],["s_huangli","s_huangli2"],["s_hindu","s_events"],["n_alarm","n_kids"],["n_note","n_cal"],["n_phone","n_photo"],["n_music","s_radio","s_bt"],["s_glow"],["n_pets","n_sakura","n_star","n_eink","n_float","n_stand"],["n_timer"],["s_life"],["n_off"]];
+const MOM = [["morning","#F3A93B","sun","psun",1],["rain","#6FA2FF","rain","p6",1],["azan","#3FD6A4","p0","p10",0],["music","#FF7C9B","music","p1h",1],["night","#8C7BE8","sleep","p3",0]];
+const calm = matchMedia("(prefers-reduced-motion:reduce)").matches, pet = n => `img/pet/${n}.webp`;
+/* reduced motion: keep only the first frame of each pet */
+if (calm) document.addEventListener("load", e => { const i = e.target; if (i.tagName !== "IMG" || !i.src.includes("/pet/")) return; const c = document.createElement("canvas"); c.width = i.naturalWidth; c.height = i.naturalHeight; c.getContext("2d").drawImage(i, 0, 0); i.src = c.toDataURL(); }, true);
+const SH = ["cloud","cat","bunny","bear","crown","heart","star","rainbow","house","dome"];
+const COL = [["#FFFFFF","#F7EBD0"],["#F9D65C","#FDF3CC"],["#7FB6EC","#DCECFB"],["#F7AFC0","#FCE6EB"],["#A87650","#F1E3D5"],["#DB4A45","#FBE1DD"],["#6DBB7B","#E0F2E2"]];
+const T = {
+en:{n1:"Functions",n2:"Make yours",n3:"Questions",h1:"A little glow for every part of your day",sub:"Weather, prayer times, lunar and Tamil calendars, music, and a soft glow on your desk. Designed and handmade in Malaysia.",order:"Order on WhatsApp",watch:"Watch the video",chip:"RM269 for the first 20 sets, then RM299. Free shipping in West Malaysia.",try:"See it glow:",mom:["Morning","Rain","Azan","Music","Night"],
+does_h:"Tap around. It does a lot.",z_t:"12 pets live inside. Tap one!",z:["Cat","Penguin","Puppy","Bunny","Bear","Panda","Fox","Hamster","Frog","Chick","Owl","Koala"],y_h:"Which one is yours?",k_std:"Standard",k_std_p:"Classic flat top, white. First 20 sets.",k_cus:"Custom",k_cus_p:"Your choice of top and colour.",l_top:"Custom tops",l_col:"Colour:",l_msg:"Your WhatsApp message, ready to send",send:"Open WhatsApp",y_n:"Pictures are 3D renders. Colours and shapes are for reference only; the real clock may look slightly different. We confirm everything with you before we start.",
+sh:["Cloud","Cat","Bunny","Bear","Crown","Heart","Star","Rainbow","House","Crescent"],co:["White","Yellow","Blue","Pink","Brown","Red","Green"],
+how:"How ordering works",steps:[["Send the message","Your order is already written. Fill in your name and address."],["Pay in full","We start making your clock after payment."],["We build it by hand","Only 5 clocks a week, so there may be a short queue."],["Shipped within 2 weeks","Free shipping in West Malaysia, with a tracking number."]],
+spec:"The details",sp:[["Size","134 × 60 × 99 mm (standard). Custom tops are taller."],["Screen","3.5\" IPS touch, 480 × 320"],["Sound","2 stereo speakers"],["Glow","12 colour lights underneath"],["Connects","2.4 GHz Wi-Fi, Bluetooth"],["Power","USB-C, 5 V"],["Body","PETG"],["In the box","Clock, USB-C cable, quick-start card"],["Warranty","6 months. Not for clocks opened or damaged by the user."]],
+c_h:"Make videos? Say hi.",c_p:"Want to try Halo Time or show it to your followers? Message us, or take the photos, screens and video from the press kit.",c_b:"Talk about a collab",c_k:"Press kit",f_h:"Good questions",ask:"Ask something else",foot:"Designed and handmade in Malaysia",guide:"User guide",copy:"© 2026 Halo Time. All rights reserved.",c_n:"Everything in the press kit is free to use in your content. For anything else, please ask us first.",close:"Close",v_n:"Screens come from the clock's own software. The video shows the standard clock.",
+qa:[["Is it only for Muslim homes?","No. You choose Islamic, Chinese or Hindu/Tamil features in any mix, or none. Without Islamic ticked, there are no prayer times and no azan. Menus are in English, Bahasa Melayu and Chinese; there is no Tamil menu."],["Does it need Wi-Fi?","Weather, radio, prices and updates need 2.4 GHz Wi-Fi. Without it you still have the time, alarms, prayer times, azan, calendar and notes."],["When will I get it?","We start after full payment and ship within 2 weeks. We make 5 a week, so ask us about the queue."],["Do you ship to Sabah and Sarawak?","Shipping is free in West Malaysia only. For Sabah, Sarawak and Labuan the shipping cost is extra; message us and we will tell you the price first."],["Is there a warranty?","Yes, 6 months. It does not cover clocks opened up or damaged by the user."],["Will it get new features?","Yes. Updates are free and install at night over Wi-Fi."],["Can I play music from my phone?","Yes. It works as a Bluetooth speaker, and two clocks can play together."]],
+m:{std:"Hi Halo Time! I'd like to order a clock 😊\n\nModel: Standard, flat top, white\nPrice on website: RM269 early bird (RM299 after 20 sets)\nQuantity: 1\nName: \nState / postcode: \n\nIs the early bird price still available, and how long is the queue now?",
+cus:"Hi Halo Time! I'd like a custom clock 😊\n\nTop: {s}\nColour: {c}\nPrice on website: RM459\nQuantity: 1\nName: \nState / postcode: \n\nCan you make this one, and how long will it take?",
+col:"Hi Halo Time! I make content and I'm interested in your clock.\n\nMy name: \nMy page / channel link: \nPlatform and followers: \nMy idea: \n\nDo you have a review unit or a collab plan? Thank you!",
+ask:"Hi Halo Time! I saw your website and have a question before I order:\n\n"}},
+ms:{n1:"Fungsi",n2:"Pilih gaya",n3:"Soalan",h1:"Cahaya kecil yang menemani hari anda",sub:"Cuaca, waktu solat, kalendar Cina dan Tamil, muzik, serta cahaya lembut di meja anda. Direka dan dibuat dengan tangan di Malaysia.",order:"Tempah di WhatsApp",watch:"Tonton video",chip:"RM269 untuk 20 set pertama, kemudian RM299. Penghantaran percuma di Semenanjung Malaysia.",try:"Lihat cahayanya:",mom:["Pagi","Hujan","Azan","Muzik","Malam"],
+does_h:"Cuba tekan. Banyak yang ia boleh buat.",z_t:"12 haiwan tinggal di dalamnya. Cuba tekan!",z:["Kucing","Penguin","Anak anjing","Arnab","Beruang","Panda","Musang","Hamster","Katak","Anak ayam","Burung hantu","Koala"],y_h:"Yang mana pilihan anda?",k_std:"Standard",k_std_p:"Atas rata klasik, putih. 20 set pertama.",k_cus:"Tempahan khas",k_cus_p:"Pilih bentuk atas dan warna sendiri.",l_top:"Bentuk atas tempahan khas",l_col:"Warna:",l_msg:"Mesej WhatsApp anda, sedia untuk dihantar",send:"Buka WhatsApp",y_n:"Gambar ialah lukisan 3D. Warna dan bentuk sebagai rujukan sahaja; jam sebenar mungkin sedikit berbeza. Kami sahkan semuanya dengan anda sebelum mula.",
+sh:["Awan","Kucing","Arnab","Beruang","Mahkota","Hati","Bintang","Pelangi","Rumah","Bulan sabit"],co:["Putih","Kuning","Biru","Merah jambu","Coklat","Merah","Hijau"],
+how:"Cara menempah",steps:[["Hantar mesej","Tempahan sudah siap ditulis. Isi nama dan alamat anda."],["Bayar penuh","Kami mula membuat jam selepas bayaran diterima."],["Kami buat dengan tangan","Hanya 5 jam seminggu, jadi mungkin ada giliran."],["Dihantar dalam 2 minggu","Percuma di Semenanjung Malaysia, dengan nombor penjejakan."]],
+spec:"Butiran",sp:[["Saiz","134 × 60 × 99 mm (standard). Bentuk khas lebih tinggi."],["Skrin","Sentuh IPS 3.5\", 480 × 320"],["Bunyi","2 pembesar suara stereo"],["Cahaya","12 lampu berwarna di bawah"],["Sambungan","Wi-Fi 2.4 GHz, Bluetooth"],["Kuasa","USB-C, 5 V"],["Badan","PETG"],["Dalam kotak","Jam, kabel USB-C, kad panduan ringkas"],["Waranti","6 bulan. Tidak termasuk jam yang dibuka atau dirosakkan pengguna."]],
+c_h:"Buat video? Jom berbual.",c_p:"Mahu cuba Halo Time atau tunjukkan kepada pengikut anda? Mesej kami, atau ambil gambar, skrin dan video daripada kit media.",c_b:"Bincang kerjasama",c_k:"Kit media",f_h:"Soalan yang bagus",ask:"Tanya soalan lain",foot:"Direka dan dibuat dengan tangan di Malaysia",guide:"Panduan pengguna",copy:"© 2026 Halo Time. Hak cipta terpelihara.",c_n:"Semua dalam kit media bebas digunakan dalam kandungan anda. Untuk yang lain, sila minta izin kami dahulu.",close:"Tutup",v_n:"Skrin datang daripada perisian jam itu sendiri. Video menunjukkan jam standard.",
+qa:[["Adakah ia hanya untuk rumah orang Islam?","Tidak. Anda pilih ciri Islam, Cina atau Hindu/Tamil dalam apa-apa gabungan, atau tiada langsung. Jika Islam tidak ditanda, tiada waktu solat dan tiada azan. Menu dalam Bahasa Melayu, English dan Cina; tiada menu bahasa Tamil."],["Perlukah Wi-Fi?","Cuaca, radio, harga dan kemas kini perlukan Wi-Fi 2.4 GHz. Tanpanya, masa, penggera, waktu solat, azan, kalendar dan nota masih berfungsi."],["Bila saya akan terima?","Kami mula selepas bayaran penuh dan menghantar dalam 2 minggu. Kami buat 5 seminggu, jadi tanya kami tentang giliran."],["Ada penghantaran ke Sabah dan Sarawak?","Penghantaran percuma hanya di Semenanjung Malaysia. Untuk Sabah, Sarawak dan Labuan, kos penghantaran adalah tambahan; mesej kami dan kami beritahu harganya dahulu."],["Ada waranti?","Ada, 6 bulan. Tidak meliputi jam yang dibuka atau dirosakkan oleh pengguna."],["Adakah ciri baharu akan ditambah?","Ya. Kemas kini percuma dan dipasang pada waktu malam melalui Wi-Fi."],["Boleh mainkan muzik dari telefon?","Boleh. Ia berfungsi sebagai pembesar suara Bluetooth, dan dua jam boleh main bersama."]],
+m:{std:"Hai Halo Time! Saya mahu tempah sebuah jam 😊\n\nModel: Standard, atas rata, putih\nHarga di laman web: RM269 harga awal (RM299 selepas 20 set)\nKuantiti: 1\nNama: \nNegeri / poskod: \n\nHarga awal masih ada? Berapa lama giliran sekarang?",
+cus:"Hai Halo Time! Saya mahu jam tempahan khas 😊\n\nBentuk atas: {s}\nWarna: {c}\nHarga di laman web: RM459\nKuantiti: 1\nNama: \nNegeri / poskod: \n\nBoleh buat yang ini? Berapa lama siapnya?",
+col:"Hai Halo Time! Saya pencipta kandungan dan berminat dengan jam anda.\n\nNama saya: \nPautan halaman / saluran: \nPlatform dan pengikut: \nIdea saya: \n\nAda unit untuk ulasan atau pelan kerjasama? Terima kasih!",
+ask:"Hai Halo Time! Saya sudah lihat laman web anda dan ada soalan sebelum menempah:\n\n"}},
+zh:{n1:"功能",n2:"选一台",n3:"问答",h1:"一盏小光，陪你过每一天",sub:"天气、祈祷时间、农历和淡米尔历、音乐，还有桌面上柔柔的光。马来西亚设计，手工制作。",order:"WhatsApp 下单",watch:"看视频",chip:"首 20 套 RM269，之后 RM299，西马包邮。",try:"看它发光：",mom:["早上","下雨","Azan","音乐","晚上"],
+does_h:"点点看，它会的还真不少",z_t:"钟里住着 12 只小动物，点一只试试！",z:["小猫","小企鹅","小狗","小兔","小熊","熊猫","小狐狸","仓鼠","青蛙","小鸡","猫头鹰","考拉"],y_h:"哪一台是你的？",k_std:"标准款",k_std_p:"经典平顶，白色。首 20 套。",k_cus:"定制款",k_cus_p:"造型和颜色由你选。",l_top:"定制造型",l_col:"颜色：",l_msg:"要发的 WhatsApp，已经帮你写好",send:"打开 WhatsApp",y_n:"图片是 3D 效果图，颜色和造型仅供参考，实物可能略有不同。开始制作前会跟你确认。",
+sh:["云朵","猫咪","兔子","小熊","皇冠","爱心","星星","彩虹","小房子","新月"],co:["白色","黄色","蓝色","粉色","棕色","红色","绿色"],
+how:"怎么下单",steps:[["发出消息","内容已经写好，填上名字和地址就行。"],["付清全款","收到款项后才开始制作。"],["手工制作","一个礼拜只做 5 台，可能要排一下队。"],["两个礼拜内寄出","西马包邮，会给你追踪号。"]],
+spec:"规格",sp:[["尺寸","标准款 134 × 60 × 99 mm，定制造型会高一些"],["屏幕","3.5 寸 IPS 触摸屏，480 × 320"],["声音","2 个立体声喇叭"],["灯光","底部 12 颗彩色灯"],["连接","2.4 GHz Wi-Fi、蓝牙"],["电源","USB-C，5 V"],["外壳","PETG"],["包装内容","钟、USB-C 线、快速上手卡"],["保修","半年。自行拆开或人为损坏不保修。"]],
+c_h:"你拍视频？来聊聊",c_p:"想试用 Halo Time，或介绍给你的粉丝？发消息给我们，也可以直接下载资料包里的产品图、画面和视频。",c_b:"聊合作",c_k:"下载资料包",f_h:"大家常问",ask:"问别的问题",foot:"马来西亚设计，手工制作",guide:"说明书",copy:"© 2026 Halo Time 版权所有",c_n:"资料包里的内容都可以用在你的作品里，其他内容请先问我们。",close:"关闭",v_n:"画面来自钟本身的软件。视频里是标准款。",
+qa:[["只适合穆斯林家庭吗？","不是。伊斯兰、华人、兴都 / 淡米尔的功能可以任意搭配，也可以都不选。没勾伊斯兰，就没有祈祷时间和 azan。菜单有中文、English 和 Bahasa Melayu，没有淡米尔文菜单。"],["需要 Wi-Fi 吗？","天气、电台、价格和更新需要 2.4 GHz Wi-Fi。没有的话，时间、闹钟、祈祷时间、azan、日历和便签照样能用。"],["多久能收到？","付清全款后开始做，两个礼拜内寄出。一个礼拜只做 5 台，可以先问我们排到哪里。"],["可以寄到东马吗？","只有西马包邮。沙巴、砂拉越和纳闽的运费另计，先发消息给我们，我们会先告诉你多少钱。"],["有保修吗？","有，保修半年。自行拆开或人为损坏不在范围内。"],["以后会有新功能吗？","会。更新免费，夜里通过 Wi-Fi 自动安装。"],["可以放手机的音乐吗？","可以。它也是蓝牙喇叭，两台钟还能一起播放。"]],
+m:{std:"你好，Halo Time！我想订一台钟 😊\n\n款式：标准款，平顶，白色\n网站价格：早鸟 RM269（20 套之后 RM299）\n数量：1\n名字：\n州属 / 邮区：\n\n请问早鸟价还有吗？现在要排多久？",
+cus:"你好，Halo Time！我想定制一台钟 😊\n\n造型：{s}\n颜色：{c}\n网站价格：RM459\n数量：1\n名字：\n州属 / 邮区：\n\n请问这款可以做吗？大概要多久？",
+col:"你好，Halo Time！我是内容创作者，对你们的钟有兴趣。\n\n我的名字：\n主页 / 频道链接：\n平台和粉丝数：\n我的想法：\n\n请问有试用机或合作方案吗？谢谢！",
+ask:"你好，Halo Time！我看了你们的网站，下单前想问一下：\n\n"}}
+};
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+let lang = "en", cat = 0, pic = 0, kind = "std", shape = 0, colr = 0;
+const press = (els, i) => els.forEach((b, j) => b.setAttribute("aria-pressed", j === i));
+
+/* moments: the page takes the colour of the glow */
+$("#shots").innerHTML = MOM.map(([k]) => `<img src="img/hero_${k}.webp" alt="" width="1100" height="1000">`).join("") + `<img class="live" alt="">`;
+$("#moments").insertAdjacentHTML("beforeend", MOM.map(([, c]) => `<button style="--c:${c}"><i></i><span></span></button>`).join(""));
+$$("#moments button span").forEach(s => s.style.margin = 0);
+function moment(i){
+  document.body.dataset.m = MOM[i][0];
+  $$("#shots img:not(.live)").forEach((im, j) => im.classList.toggle("on", j === i));
+  press($$("#moments button"), i);
+  const live = $(".live"), on = MOM[i][4] && !calm; live.classList.remove("on"); if (on) { live.onload = () => live.classList.add("on"); live.src = `img/live_${MOM[i][0]}.webp`; }
+  $$(".pet").forEach((p, j) => { p.src = pet(MOM[i][2 + j]); p.style.animation = "none"; p.offsetWidth; p.style.animation = ""; });
+}
+$$("#moments button").forEach((b, i) => b.addEventListener("click", () => moment(i)));
+$(".fx.r").innerHTML = Array.from({length: 26}, (_, i) => `<b style="left:${(i * 37) % 100}%;animation-delay:-${(i * .29) % 1.1}s"></b>`).join("");
+$(".fx.s").innerHTML = Array.from({length: 30}, (_, i) => `<b style="left:${(i * 41 + 7) % 100}%;top:${(i * 23) % 70}%;animation-delay:-${(i * .7) % 3}s"></b>`).join("");
+
+/* functions */
+function drawPic(){ const p = PICS[cat][pic]; $("#big").src = `img/${p}.png`; $("#big").alt = FULL[lang][cat][0]; press($$("#dots button"), pic); }
+function drawCat(){
+  const [h, li] = FULL[lang][cat];
+  $("#cats").innerHTML = FULL[lang].map((c, i) => `<button role="tab" aria-selected="${i === cat}">${c[0]}</button>`).join("");
+  $("#ct").textContent = h; $("#cl").innerHTML = li.map(x => `<li>${x}</li>`).join("");
+  $("#dots").innerHTML = PICS[cat].length > 1 ? PICS[cat].map((p, i) => `<button aria-label="${h} ${i + 1}"><img src="img/${p}.png" alt="" width="480" height="320"></button>`).join("") : "";
+  drawPic();
+}
+$("#cats").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const x = $("#cats").scrollLeft; cat = [...$("#cats").children].indexOf(b); pic = 0; drawCat(); $("#cats").scrollLeft = x; $("#cats").children[cat].focus({preventScroll: true}); });
+$("#dots").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { pic = [...$("#dots").children].indexOf(b); drawPic(); } });
+
+/* the 12 pets, drawn by the clock's own software */
+$("#pets").innerHTML = ["p1h","bell","music","p11h"].map(n => `<img src="${pet(n)}" alt="" loading="lazy">`).join("");
+$("#zoo").innerHTML = Array.from({length: 12}, (_, i) => `<button><img src="${pet("p" + i)}" alt="" loading="lazy"></button>`).join("");
+const timers = {};
+function cheer(i){ const im = $$("#zoo img")[i]; clearTimeout(timers[i]); im.src = pet("p" + i + "h"); timers[i] = setTimeout(() => im.src = pet("p" + i), 2600); }
+$("#zoo").addEventListener("click", e => { const b = e.target.closest("button"); if (b) cheer([...$("#zoo").children].indexOf(b)); });
+let seen = false, turn = 0; const zooWatch = new IntersectionObserver(([e]) => seen = e.isIntersecting); zooWatch.observe($("#zoo"));
+if (!calm) setInterval(() => { if (seen && !document.hidden) cheer((turn += 5) % 12); }, 1500);
+
+/* pick yours */
+const text = k => k === "pick" ? text(kind) : T[lang].m[k].replace("{s}", T[lang].sh[shape]).replace("{c}", T[lang].co[colr]);
+function links(){ $$("[data-wa]").forEach(a => a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text(a.dataset.wa))}`); $("#bub").textContent = text("pick"); }
+function drawPick(){
+  const std = kind === "std", s = shape, c = std ? 0 : colr, n = std ? "plain" : SH[s], m = `url(img/mask_${n}.png)`, i = $("#pvm");
+  $("#pvi").src = `img/cfg_${n}.webp`; $("#pvi").alt = `${std ? T[lang].k_std : T[lang].sh[s]}, ${T[lang].co[c]}`;
+  $(".pv").classList.toggle("std", std);
+  i.style.webkitMaskImage = m; i.style.maskImage = m; i.style.backgroundColor = COL[c][0];
+  $(".yours").style.setProperty("--tint", COL[c][1]);
+  press($$("#tops button"), std ? -1 : s); press($$("#sw button"), c); $("#cn").textContent = T[lang].co[c];
+  $$("#kind button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === kind)); links();
+}
+$("#sw").innerHTML = COL.map(c => `<button style="background:${c[0]}"></button>`).join("");
+$("#kind").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; kind = b.dataset.k; drawPick(); });
+$("#tops").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { shape = [...$("#tops").children].indexOf(b); kind = "cus"; drawPick(); } });
+$("#sw").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { colr = [...$("#sw").children].indexOf(b); if (colr) kind = "cus"; drawPick(); } });
+
+function apply(l){
+  lang = l; const d = T[l];
+  document.documentElement.lang = l;
+  $$("[data-t]").forEach(el => el.textContent = d[el.dataset.t]);
+  $$(".langs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
+  $$("#moments button span").forEach((s, i) => s.textContent = d.mom[i]);
+  $("#shots").children[0].alt = "Halo Time: " + d.h1;
+  $("#tops").innerHTML = SH.map((s, i) => `<button><img src="img/cfg_${s}.webp" alt="" loading="lazy" width="860" height="780">${d.sh[i]}</button>`).join("");
+  $$("#zoo button").forEach((b, i) => b.setAttribute("aria-label", d.z[i]));
+  $$("#sw button").forEach((b, i) => { b.setAttribute("aria-label", d.co[i]); b.title = d.co[i]; });
+  $("#steps").innerHTML = d.steps.map(s => `<li><div><b>${s[0]}</b><span>${s[1]}</span></div></li>`).join("");
+  $("#spec").innerHTML = d.sp.map(s => `<div><dt>${s[0]}</dt><dd>${s[1]}</dd></div>`).join("");
+  $("#qs").innerHTML = d.qa.map(q => `<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+  drawCat(); drawPick();
+  try { localStorage.setItem("ht_lang", l); } catch (e) {}
+}
+$$(".langs button").forEach(b => b.addEventListener("click", () => apply(b.dataset.lang)));
+$("#play").addEventListener("click", () => { $("#vid").showModal(); $("#vid video").play().catch(() => {}); });
+$("#vx").addEventListener("click", () => $("#vid").close());
+$("#vid").addEventListener("click", e => { if (e.target === $("#vid")) $("#vid").close(); });
+$("#vid").addEventListener("close", () => $("#vid video").pause());
+let s0 = null; try { s0 = localStorage.getItem("ht_lang"); } catch (e) {}
+const nl = (navigator.language || "en").toLowerCase();
+apply(T[s0] ? s0 : nl.startsWith("zh") ? "zh" : nl.startsWith("ms") ? "ms" : "en");
+moment(0);
+}
+</script>
+</body>
+</html>
