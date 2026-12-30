@@ -3,13 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Halo Time 使用说明书 · User guide</title>
+<title>User guide, Panduan pengguna, 使用说明书 | Halo Time</title>
+<meta name="description" content="The Halo Time desk clock user guide in English, Malay and Chinese: first setup, Wi-Fi, prayer times, calendars, alarms, music and lights.">
+<link rel="canonical" href="https://halotime.my/manual/">
+<link rel="icon" type="image/png" sizes="192x192" href="https://halotime.my/img/icon-192.png?v=3">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#F3EEE6;font-family:-apple-system,"PingFang SC","Noto Sans SC",Roboto,sans-serif;color:#1F2733}
 header{position:sticky;top:0;z-index:5;background:#FFF8EE;border-bottom:1px solid #E6DCCB;padding:10px 12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 header h1{font-size:16px;margin:0 auto 0 0;font-weight:700}
-header button,header a{font:inherit;font-size:14px;border:1px solid #D9CBB4;background:#fff;color:#1F2733;border-radius:18px;padding:6px 14px;text-decoration:none;cursor:pointer}
+header button,header a{font:inherit;font-size:14px;border:1px solid #D9CBB4;background:#fff;color:#1F2733;border-radius:18px;padding:8px 13px;text-decoration:none;cursor:pointer}
 header button.on{background:#1F2733;color:#fff;border-color:#1F2733}
 #pages{max-width:900px;margin:0 auto;padding:10px 8px 40px}
 .pg{background:#fff;margin:0 auto 10px;box-shadow:0 1px 4px rgba(0,0,0,.12);position:relative}
@@ -19,16 +22,17 @@ header button.on{background:#1F2733;color:#fff;border-color:#1F2733}
 </head>
 <body>
 <header>
-  <h1>Halo Time 说明书</h1>
+  <h1>Halo Time</h1>
   <button id="bzh" class="on" onclick="go(1)">中文</button>
-  <button id="ben" onclick="go(28)">English</button>
-  <a href="HaloTime_User_Guide.pdf" download>下载 PDF</a>
+  <button id="ben" onclick="go(30)">English</button>
+  <button id="bms" onclick="go(59)">BM</button>
+  <a href="HaloTime_User_Guide.pdf" download aria-label="Download PDF 下载 Muat turun">PDF</a>
 </header>
-<div id="pages"><div id="msg">正在打开说明书… Loading the user guide…</div></div>
+<div id="pages"><div id="msg">正在打开说明书… Loading the user guide… Membuka panduan…</div></div>
 <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
 <script>
 const URL_PDF = "HaloTime_User_Guide.pdf";
-const EN_START = 28;
+const EN_START = 30, MS_START = 59;
 pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js";
 const box = document.getElementById("pages");
 let doc = null;
@@ -68,15 +72,19 @@ pdfjsLib.getDocument(URL_PDF).promise.then(d => {
     h.style.aspectRatio = v.width + " / " + v.height;
     box.appendChild(h); io.observe(h);
   }
-  const zh = document.getElementById("bzh"), en = document.getElementById("ben");
+  const zh = document.getElementById("bzh"), en = document.getElementById("ben"), ms = document.getElementById("bms");
   window.addEventListener("scroll", () => {
     const e = document.getElementById("p" + EN_START);
-    const isEn = e && window.scrollY + 200 >= e.offsetTop;
-    zh.classList.toggle("on", !isEn); en.classList.toggle("on", isEn);
+    const f = document.getElementById("p" + MS_START), y = window.scrollY + 200;
+    const at = f && y >= f.offsetTop ? 2 : e && y >= e.offsetTop ? 1 : 0;
+    [zh, en, ms].forEach((b, i) => b.classList.toggle("on", i === at));
   }, {passive: true});
-  if (location.hash === "#en") setTimeout(() => go(EN_START), 300);
+  let want = location.hash.slice(1);
+  if (!want) try { want = localStorage.getItem("ht_lang") || ""; } catch (e) {}   /* the language chosen on halotime.my */
+  const n = {en: EN_START, ms: MS_START}[want];
+  if (n) window.scrollTo(0, document.getElementById("p" + n).offsetTop - document.querySelector("header").offsetHeight - 6);
 }).catch(() => {
-  box.innerHTML = '<div id="msg">打不开在线版，请点右上角「下载 PDF」。<br>Could not open the online viewer. Tap "下载 PDF" to download it.</div>';
+  box.innerHTML = '<div id="msg">打不开在线版，请点上面的 PDF 下载。<br>Could not open the online viewer. Tap PDF to download it.<br>Tidak dapat dibuka di sini. Ketik PDF untuk muat turun.</div>';
 });
 </script>
 </body>
