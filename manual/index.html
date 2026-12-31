@@ -24,15 +24,15 @@ header button.on{background:#1F2733;color:#fff;border-color:#1F2733}
 <header>
   <h1>Halo Time</h1>
   <button id="bzh" class="on" onclick="go(1)">中文</button>
-  <button id="ben" onclick="go(30)">English</button>
-  <button id="bms" onclick="go(59)">BM</button>
+  <button id="ben" onclick="go(33)">English</button>
+  <button id="bms" onclick="go(65)">BM</button>
   <a href="HaloTime_User_Guide.pdf" download aria-label="Download PDF 下载 Muat turun">PDF</a>
 </header>
 <div id="pages"><div id="msg">正在打开说明书… Loading the user guide… Membuka panduan…</div></div>
 <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
 <script>
 const URL_PDF = "HaloTime_User_Guide.pdf";
-const EN_START = 30, MS_START = 59;
+const EN_START = 33, MS_START = 65;
 pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js";
 const box = document.getElementById("pages");
 let doc = null;
