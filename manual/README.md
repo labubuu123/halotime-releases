@@ -6,6 +6,6 @@
 One PDF: Chinese, English, Malay (use the PDF bookmarks to jump).
 Satu PDF: Cina, Inggeris, Bahasa Melayu (guna penanda halaman PDF).
 
-适用于固件 v4.3.3 · For firmware v4.3.3 · Untuk perisian tegar v4.3.3
+适用于固件 v4.3.4 · For firmware v4.3.4 · Untuk perisian tegar v4.3.4
 
 软件更新 · Software updates: [Releases](https://github.com/labubuu123/halotime-releases/releases)
